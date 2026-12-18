@@ -76,5 +76,4 @@ Sofern Sie keine Einwände haben, würden wir mit dieser Ausrichtung beginnen.
 
 Mit freundlichen Grüßen
 
-Lars Görres, Leon Loos, Jannik Jantzon
-(Matrikelnummern hier ausgelassen, stehen in der gesendeten Mail)
+Lars Görres 653242023, Leon Loos 653232013, Jannik Jantzon 651232011
