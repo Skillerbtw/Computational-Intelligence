@@ -42,3 +42,39 @@ Interessant wäre auch ein Vergleich zwischen Datensätzen mit hohen Bilddimensi
 
 Viele Grüße
 Susanne Rosenthal
+
+---
+
+**Von:** Gruppe (Lars Görres, Leon Loos, Jannik Jantzon)
+**An:** Rosenthal, Susanne <susanne.rosenthal@rh-koeln.de>
+**Gesendet:** Dezember 2026, nach der Rückmeldung oben
+**Betreff:** AW: Abstimmung des Themas der Gruppenarbeit in Computational Intelligence
+
+Sehr geehrte Frau Rosenthal,
+vielen Dank für Ihre Rückmeldung. Es tut uns leid, dass wir jetzt erst antworten, hatten Gruppen intern ein paar Probleme die aber jetzt behoben sind. Wir haben das Thema entsprechend angepasst und würden es so umsetzen:
+
+Thema: Vergleich klassischer Klassifikationsverfahren auf den Merkmalen eines CNN
+
+Aufbau:
+
+Ein CNN mit vier Faltungsblöcken (Convolution und Pooling) wird mit dem üblichen MLP als letzter Schicht trainiert. Dieses Netz dient als Referenz.
+Danach frieren wir die Faltungs- und Pooling-Schichten ein. Auf genau denselben Merkmalen trainieren wir anschließend SVM, k-NN und vergleichen sie mit dem MLP.
+Die Hyperparameter der Verfahren (z. B. C und gamma bei der SVM, k beim k-NN) wählen wir auf einem eigenen Validierungsdatensatz.
+
+Als Datensätze nutzen wir Hund/Katze(binär) und Animals-10 (nicht binär)
+
+Beide Datensätze sind etwa gleich groß. So lässt sich der binäre Fall direkt mit dem Fall mehrerer Klassen vergleichen.
+Zu den hohen Bilddimensionen würden wir zusätzlich die Bildauflösung variieren, z. B. 128 × 128 gegenüber 224 × 224 Pixeln. Wäre das in Ihrem Sinne, oder dachten Sie an einen Datensatz, dessen Bilder grundsätzlich deutlich höher aufgelöst sind?
+
+Als Vergleichskriterien nutzen wir:
+
+Klassifikationsleistung auf den Testdaten (Accuracy, Balanced Accuracy, F1-Score, ROC-AUC)
+Trainingszeit, Vorhersagezeit und Speicherbedarf der Verfahren
+Entwicklung der Loss-Funktion über die Trainingsiterationen beim CNN
+
+Sofern Sie keine Einwände haben, würden wir mit dieser Ausrichtung beginnen.
+
+Mit freundlichen Grüßen
+
+Lars Görres, Leon Loos, Jannik Jantzon
+(Matrikelnummern hier ausgelassen, stehen in der gesendeten Mail)

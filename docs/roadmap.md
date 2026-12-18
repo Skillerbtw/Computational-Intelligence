@@ -2,10 +2,11 @@
 
 ## Nächster Schritt
 
-Antwort an die Dozentin senden. Danach finale Läufe für beide Aufgaben starten, am besten auf demselben Rechner:
+Finale Läufe für beide Aufgaben starten, am besten auf demselben Rechner:
 `python src/benchmark.py binary_classification --name final` und
 `python src/benchmark.py multi_classification --name final`. Danach die Diagramme zeichnen
-(Befehl in der README unter „Diagramme“) und auswerten.
+(Befehl in der README unter „Diagramme“) und auswerten. Die Antwort der Dozentin zur
+Bildauflösung steht noch aus.
 
 ## Ziel
 
@@ -25,7 +26,7 @@ Stand: offen · in Arbeit · fertig. Wer: Name eintragen, sobald jemand die Aufg
 | Finaler Lauf `multi_classification` | `runs/multi_classification/final/seed_0..4/` | | offen |
 | Diagramme auf `runs/<Aufgabe>/<Name>/seed_*/` umstellen, Loss-Verläufe als Vergleich, binär gegen mehrklassig | 6 Skripte in `plots/` | | fertig |
 | Diagramme des finalen Laufs zeichnen und auswerten | PNGs in `plots/final/` | | offen |
-| Antwort an die Dozentin abstimmen und senden (Ausrichtung, Rückfrage zur Bildauflösung) | E-Mail | | offen |
+| Antwort an die Dozentin senden (Ausrichtung, Rückfrage zur Bildauflösung) | Verlauf in `email/` | | fertig |
 | Bildauflösung als Einstellung, z. B. 128 und 224 Pixel, falls die Dozentin zustimmt | `src/benchmark.py` | | offen |
 
 ## Offene Punkte
@@ -36,6 +37,7 @@ Stand: offen · in Arbeit · fertig. Wer: Name eintragen, sobald jemand die Aufg
 
 ## Fertig
 
+- 2026-12-18 Antwort an die Dozentin gesendet: SVM und k-NN auf den CNN-Merkmalen, binär gegen 10 Klassen, Rückfrage zur Bildauflösung
 - 2026-12-18 Diagramme auf das neue Format umgestellt, dazu Loss-Verlauf (`loss.py`) und Parametersuche (`tuning.py`)
 - 2026-12-18 Ordner aufgeräumt, Code nach `src/`, Aufgaben `binary_classification` und `multi_classification` (Animals-10)
 - 2026-12-17 Erster finaler Lauf Cats vs. Dogs mit 5 Seeds (Test-Accuracy: Baseline 92,2 %, SVM 92,1 %, frischer MLP 92,2 %, kNN 91,2 %). Entfernt, wird mit dem neuen Code wiederholt.
