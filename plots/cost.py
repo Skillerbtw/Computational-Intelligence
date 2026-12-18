@@ -3,6 +3,8 @@
 Mittelwert über die Seeds. Voller Punkt: 2 Klassen, Ring: 10 Klassen.
 """
 
+import math
+
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from style import HEADS, MUTED, TASKS, german, label_heads, load, run_name, save, tasks_in
@@ -40,7 +42,10 @@ for ax, (column, (title, label, unit)) in zip(axes, PANELS.items(), strict=True)
                 text, (value, y), xytext=(9, 0), textcoords="offset points", va="center", fontsize=9
             )
     ax.set_xscale("log")
-    ax.xaxis.set_major_formatter(lambda value, _: german(value, digits=0 if value >= 1 else 1))
+    # so viele Nachkommastellen wie nötig: 0,01 · 0,1 · 1 · 10
+    ax.xaxis.set_major_formatter(
+        lambda value, _: german(value, digits=max(0, -math.floor(math.log10(value))))
+    )
     ax.margins(x=0.25)
     ax.grid(axis="x")
     ax.set_title(title)

@@ -60,7 +60,10 @@ for column, task in enumerate(tasks):
     svm = rows[rows["head"] == "SVM"].pivot_table(
         index="gamma", columns="C", values="val_accuracy", aggfunc="mean"
     )
-    image = ax.imshow(svm, cmap="Oranges", aspect="auto")
+    # Farbe nur für die obersten 10 Prozentpunkte, damit Ausreißer nach unten nicht alles
+    # andere gleich dunkel machen. Die Zahl steht ohnehin in jedem Feld.
+    best_value = np.nanmax(svm.to_numpy())
+    image = ax.imshow(svm, cmap="Oranges", aspect="auto", vmin=best_value - 10, vmax=best_value)
     for (y, x), value in np.ndenumerate(svm.to_numpy()):
         dark = image.norm(value) > 0.6
         ax.text(
