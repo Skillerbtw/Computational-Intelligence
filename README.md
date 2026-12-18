@@ -17,7 +17,7 @@ wechselt. Verglichen wird auf zwei Aufgaben, um binär gegen mehrklassig zu test
 | `src/benchmark.py` | alles Gemeinsame: Daten, Faltungs-Kernel, Training, Messung, Export |
 | `requirements.txt` | Pakete für `pip` |
 | `pyproject.toml`, `uv.lock` | dasselbe für `uv` (optional, dann `uv run src/benchmark.py …`) |
-| `plots/` | Diagramm-Skripte, noch für das alte Ergebnisformat (werden umgestellt) |
+| `plots/` | Diagramm-Skripte, lesen aus `runs/` und schreiben PNGs nach `plots/<Lauf>/` |
 | `docs/` | Stand, nächster Schritt und Entscheidungen |
 
 Eine weitere Aufgabe kommt als neue Klasse in `src/tasks.py` dazu und wird dort in `TASKS`
@@ -103,6 +103,27 @@ für beide Aufgaben im gleichen Format:
   der Nachbarn und bei der SVM den Abstand zur Trennfläche.
 - Einen Loss-Verlauf gibt es nur für CNN und MLP. SVM und kNN lernen nicht in Iterationen.
 - Zeiten gelten nur für den Kopf, gemessen auf einem CPU-Kern.
+
+## Diagramme
+
+Jedes Skript in `plots/` liest einen Lauf beider Aufgaben (`runs/<Aufgabe>/<Lauf>/seed_*/`) und
+speichert ein PNG unter `plots/<Lauf>/`. Fehlt eine Aufgabe, zeigt es nur die vorhandene.
+
+```bash
+for name in loss validation_curve accuracy difference cost tuning; do python plots/$name.py --run final; done
+```
+
+| Skript | Zeigt |
+|---|---|
+| `loss.py` | Loss-Verlauf von CNN und frisch trainiertem MLP, Training je Iteration, Validierung je Epoche |
+| `validation_curve.py` | Validierungs-Accuracy des CNN je Epoche und die beste Epoche je Seed |
+| `accuracy.py` | Accuracy und Balanced Accuracy auf den Testdaten je Kopf und Seed |
+| `difference.py` | Abstand jedes Kopfs zur Baseline in Prozentpunkten, beide Aufgaben auf derselben Skala |
+| `cost.py` | Vorhersagezeit und Speicherbedarf der Köpfe |
+| `tuning.py` | Parametersuche von kNN (je k) und SVM (je C und gamma), Bestwert am Rand markiert |
+
+Die dünnen grauen Linien „Raten“ zeigen, was ein Modell ohne Wissen erreicht: Loss ln(Anzahl
+Klassen) und Accuracy 1 / Anzahl Klassen.
 
 ## Reproduzierbarkeit
 

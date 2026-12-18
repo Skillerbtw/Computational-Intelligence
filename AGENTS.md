@@ -21,6 +21,7 @@ nicht im Repo). Gibt es die Datei, gilt sie zusätzlich: @AGENTS.local.md
   `requirements.txt`, `uv.lock`, `.gitignore`). `CLAUDE.md` enthält nur `@AGENTS.md`, damit
   alle Agenten dieselben Regeln lesen.
 - Code in `src/`, Diagramm-Skripte in `plots/`, Präsentationsvorlage in `util/`.
+- E-Mails zur Gruppenarbeit (Abstimmung mit der Dozentin) in `email/`.
 - Doku in `docs/`: Stand, nächster Schritt und offene Punkte in `docs/roadmap.md`, Entscheidungen
   mit Grund in `docs/entscheidungen.md` (neueste oben, nur ergänzen).
 - Keine Berichte, Notizen oder Kopien als eigene Datei (`SUMMARY.md`, `_v2`, `_old`).
