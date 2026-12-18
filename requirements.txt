@@ -1,0 +1,10 @@
+# Python 3.12 oder neuer
+torch==2.15.0
+numpy==2.5.5
+scikit-learn==1.10.0
+datasets==5.2.0
+pillow==13.0.0
+pandas==3.1.2
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.11.2

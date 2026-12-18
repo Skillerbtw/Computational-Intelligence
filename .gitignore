@@ -1,0 +1,22 @@
+# Betriebssystem
+.DS_Store
+Thumbs.db
+
+# Persönlich und geheim (eigene Regeln, Agenten-Einstellungen)
+.env
+.env.*
+!.env.example
+AGENTS.local.md
+CLAUDE.local.md
+.claude/
+.agents/
+.codex/
+
+# Python
+.venv/
+__pycache__/
+.ruff_cache/
+
+# Daten und Ergebnisse (werden von src/benchmark.py erzeugt)
+data/
+runs/
