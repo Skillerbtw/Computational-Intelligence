@@ -2,15 +2,15 @@
 
 ## Nächster Schritt
 
-Antwort an die Dozentin senden und Random Forest ergänzen. Danach finale Läufe für beide Aufgaben starten, am besten auf demselben Rechner:
+Antwort an die Dozentin senden. Danach finale Läufe für beide Aufgaben starten, am besten auf demselben Rechner:
 `python src/benchmark.py binary_classification --name final` und
 `python src/benchmark.py multi_classification --name final`. Danach die Diagramme zeichnen
 (Befehl in der README unter „Diagramme“) und auswerten.
 
 ## Ziel
 
-Benchmark: CNN mit MLP-Kopf (Baseline) gegen dieselben Faltungs-Kernel mit SVM, kNN und
-Random Forest als Kopf, so mit der Dozentin abgestimmt.
+Benchmark: CNN mit MLP-Kopf (Baseline) gegen dieselben Faltungs-Kernel mit SVM bzw. kNN als
+Kopf, ausgerichtet nach der Rückmeldung der Dozentin.
 Verglichen wird, wie sich der Abstand zwischen den Köpfen von zwei Klassen (Katze, Hund) auf
 zehn Klassen (Animals-10) verändert. Erfolg: Für jede Aufgabe liegen 5 Seeds im gleichen
 Exportformat vor, und die Diagramme zeigen den Vergleich samt Loss-Verlauf.
@@ -26,7 +26,6 @@ Stand: offen · in Arbeit · fertig. Wer: Name eintragen, sobald jemand die Aufg
 | Diagramme auf `runs/<Aufgabe>/<Name>/seed_*/` umstellen, Loss-Verläufe als Vergleich, binär gegen mehrklassig | 6 Skripte in `plots/` | | fertig |
 | Diagramme des finalen Laufs zeichnen und auswerten | PNGs in `plots/final/` | | offen |
 | Antwort an die Dozentin abstimmen und senden (Ausrichtung, Rückfrage zur Bildauflösung) | E-Mail | | offen |
-| Random Forest als weiteren Kopf ergänzen (Wunsch der Dozentin) | `src/heads.py`, alle Exporte und Diagramme | | offen |
 | Bildauflösung als Einstellung, z. B. 128 und 224 Pixel, falls die Dozentin zustimmt | `src/benchmark.py` | | offen |
 
 ## Offene Punkte

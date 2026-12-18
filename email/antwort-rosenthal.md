@@ -14,7 +14,7 @@ vielen Dank für Ihre Rückmeldung und die Anregungen. Wir haben das Thema entsp
 **Aufbau**
 
 1. Ein CNN mit vier Faltungsblöcken (Convolution und Pooling) wird mit dem üblichen MLP als letzter Schicht trainiert. Dieses Netz dient als Referenz.
-2. Danach frieren wir die Faltungs- und Pooling-Schichten ein. Auf genau denselben Merkmalen trainieren wir anschließend SVM, k-NN und Random Forest und vergleichen sie mit dem MLP.
+2. Danach frieren wir die Faltungs- und Pooling-Schichten ein. Auf genau denselben Merkmalen trainieren wir anschließend SVM und k-NN und vergleichen sie mit dem MLP.
 3. Die Hyperparameter der Verfahren (z. B. C und gamma bei der SVM, k beim k-NN) wählen wir auf einem eigenen Validierungsdatensatz. Die Testdaten bleiben für die abschließende Bewertung.
 
 **Datensätze**
